@@ -1,0 +1,36 @@
+# Entornos y cachés
+.venv/
+entorno_paquetes/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Datos y archivos grandes - ajusta según necesites
+*.csv
+*.xlsx
+*.zip
+*.tar.gz
+
+# Carpetas del sistema / OneDrive
+AppData/
+Documents/
+Downloads/
+OneDrive/
+Contacts/
+Favorites/
+Saved Games/
+~$*
+.DS_Store
+Thumbs.db
+
+# Logs y builds
+*.log
+dist/
+build/
